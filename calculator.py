@@ -10,13 +10,13 @@ try:
     elif operator == '*':
         result = num1 * num2
     elif operator == '/':
-        if num2 == 0:
-            result = "Ошибка! Деление на ноль."
-        else:
-            result = num1 / num2
+        result = num1 / num2
     else:
         result = "Неверная операция!"
 
     print("Результат:", result)
 except ValueError:
     print("Ошибка! Введите числа.")
+except ZeroDivisionError:
+    print('на ноль делить нельзя!')
+
